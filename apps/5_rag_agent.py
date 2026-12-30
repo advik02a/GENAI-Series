@@ -257,3 +257,4 @@ if st.session_state.document_uploaded and st.session_state.agent:
                 except Exception as e:
 
                     st.error(f"Something went wrong: {e}")
+                    
